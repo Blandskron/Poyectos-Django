@@ -1,159 +1,345 @@
-# 🚀 Repositorio General — Django Módulo 6
+# 🚀 Repositorio General — Django Módulo 6 y Módulo 7
 
-Bienvenido al repositorio organizador del **Módulo 6 de Django**.
-Aquí encontrarás todas las lecciones, ejercicios y proyectos desarrollados durante el módulo, organizados por lección y actividad práctica.
+Bienvenido al repositorio organizador de los módulos de **Django Backend Development**.
 
----
-
-# 📚 Contenido del Módulo
-
-## 🟢 Lección 1 — Introducción a Django
-
-### 📌 Introducción a Django
-
-Proyecto introductorio donde se presentan los conceptos básicos de Django, estructura inicial y funcionamiento general del framework.
-
-🔗 [M6-L1-D1-IntroduccionDjango](https://github.com/Blandskron/M6-L1-D1-IntroduccionDjango?utm_source=chatgpt.com)
+Aquí encontrarás todas las lecciones, ejercicios y proyectos desarrollados durante los módulos, organizados por número de módulo, lección y actividad práctica.
 
 ---
 
-### 📌 Explorador Django
+# 🐍 MÓDULO 6 — Fundamentos de Django
 
-Primer acercamiento práctico a la exploración de proyectos Django, archivos principales y comandos básicos.
-
-🔗 [M6-L1-D1-ExploradorDjango](https://github.com/Blandskron/M6-L1-D1-ExploradorDjango?utm_source=chatgpt.com)
+En este módulo se trabajan las bases del framework Django, creación de proyectos, arquitectura inicial, templates, formularios, autenticación, permisos y administración.
 
 ---
 
-### 📌 Configuración de Entorno Django
+# 📚 Contenido del Módulo 6
 
-Configuración del entorno de desarrollo, instalación de dependencias y preparación inicial del proyecto.
+---
 
-🔗 [M6-L1-D2-EntornoConfigDjango](https://github.com/Blandskron/M6-L1-D2-EntornoConfigDjango?utm_source=chatgpt.com)
+# 🟢 Lección 1 — Introducción a Django
+
+## 📌 Introducción a Django
+
+Conceptos principales de Django, estructura inicial de un proyecto y funcionamiento del framework.
+
+🔗 https://github.com/Blandskron/M6-L1-D1-IntroduccionDjango
+
+---
+
+## 📌 Explorador Django
+
+Exploración de proyectos Django, estructura de carpetas, archivos principales y comandos iniciales.
+
+🔗 https://github.com/Blandskron/M6-L1-D1-ExploradorDjango
+
+---
+
+## 📌 Configuración de Entorno Django
+
+Preparación del ambiente de desarrollo, instalación de dependencias y configuración inicial.
+
+🔗 https://github.com/Blandskron/M6-L1-D2-EntornoConfigDjango
 
 ---
 
 # 🟢 Lección 2 — Configuración y Modularización
 
-### 📌 Inicialización de Proyecto Django
+## 📌 Inicialización Proyecto Django
 
-Creación inicial de un proyecto Django y comprensión de su estructura principal.
+Creación inicial de proyectos Django y análisis de su arquitectura.
 
-🔗 [M6-L2-D1-InitVerificadorDjango](https://github.com/Blandskron/M6-L2-D1-InitVerificadorDjango?utm_source=chatgpt.com)
-
----
-
-### 📌 Configuración Modular Django
-
-Separación y organización modular de aplicaciones dentro de Django.
-
-🔗 [M6-L2-D2-ConfigModularDjango](https://github.com/Blandskron/M6-L2-D2-ConfigModularDjango?utm_source=chatgpt.com)
+🔗 https://github.com/Blandskron/M6-L2-D1-InitVerificadorDjango
 
 ---
 
-### 📌 Proyecto Taskboard
+## 📌 Configuración Modular Django
 
-Proyecto práctico de tablero de tareas utilizando arquitectura Django modular.
+Separación de aplicaciones, buenas prácticas y organización modular.
 
-🔗 [M6-L2-D3-taskboard_project](https://github.com/Blandskron/M6-L2-D3-taskboard_project?utm_source=chatgpt.com)
-
----
-
-# 🟢 Lección 3 — Templates y Renderizado Dinámico
-
-### 📌 Render Dinámico y Herencia de Templates
-
-Uso de templates dinámicos, bloques reutilizables y herencia de vistas en Django.
-
-🔗 [M6-L3-D2-RenderDinamicoHerencia](https://github.com/Blandskron/M6-L3-D2-RenderDinamicoHerencia?utm_source=chatgpt.com)
+🔗 https://github.com/Blandskron/M6-L2-D2-ConfigModularDjango
 
 ---
 
-### 📌 EventSite Project
+## 📌 Taskboard Project
 
-Proyecto práctico de sitio de eventos utilizando templates dinámicos y renderizado avanzado.
+Proyecto práctico de administración de tareas utilizando Django.
 
-🔗 [M6-L3-D3-eventsite_project](https://github.com/Blandskron/M6-L3-D3-eventsite_project?utm_source=chatgpt.com)
-
----
-
-# 🟢 Lección 4 — Formularios en Django
-
-### 📌 Proyecto Formularios
-
-Introducción al manejo de formularios y captura de datos en Django.
-
-🔗 [M6-L4-D1-Proyecto-Formularios](https://github.com/Blandskron/M6-L4-D1-Proyecto-Formularios?utm_source=chatgpt.com)
+🔗 https://github.com/Blandskron/M6-L2-D3-taskboard_project
 
 ---
 
-### 📌 Proyecto Forms
+# 🟢 Lección 3 — Templates Django
 
-Aplicación práctica utilizando formularios avanzados y validaciones.
+## 📌 Render Dinámico y Herencia
 
-🔗 [M6-L4-D2-Proyecto-Forms](https://github.com/Blandskron/M6-L4-D2-Proyecto-Forms?utm_source=chatgpt.com)
+Uso de templates, bloques reutilizables y herencia visual.
 
----
-
-# 🟢 Lección 5 — Autenticación y Seguridad
-
-### 📌 Login y Logout
-
-Implementación básica de autenticación de usuarios en Django.
-
-🔗 [M6-L5-D1-LoginLogout](https://github.com/Blandskron/M6-L5-D1-LoginLogout?utm_source=chatgpt.com)
+🔗 https://github.com/Blandskron/M6-L3-D2-RenderDinamicoHerencia
 
 ---
 
-### 📌 Identity Bridge Auth
+## 📌 EventSite Project
 
-Manejo de autenticación y puente de identidad para usuarios.
+Proyecto práctico aplicando templates dinámicos.
 
-🔗 [M6-L5-D2-Identity-Bridge-Auth](https://github.com/Blandskron/M6-L5-D2-Identity-Bridge-Auth?utm_source=chatgpt.com)
-
----
-
-### 📌 Auth API
-
-Creación de endpoints de autenticación y manejo de usuarios mediante API.
-
-🔗 [M6-L5-D3-AuthApi](https://github.com/Blandskron/M6-L5-D3-AuthApi?utm_source=chatgpt.com)
+🔗 https://github.com/Blandskron/M6-L3-D3-eventsite_project
 
 ---
 
-# 🟢 Lección 6 — Usuarios, Roles y Administración
+# 🟢 Lección 4 — Formularios
 
-### 📌 Usuarios, Roles y Permisos
+## 📌 Proyecto Formularios
 
-Gestión de permisos, roles y control de acceso dentro de Django.
+Introducción al manejo de formularios.
 
-🔗 [M6-L6-D1-UsuariosRolesyPermisos](https://github.com/Blandskron/M6-L6-D1-UsuariosRolesyPermisos?utm_source=chatgpt.com)
+🔗 https://github.com/Blandskron/M6-L4-D1-Proyecto-Formularios
 
 ---
 
-### 📌 Administrador Django
+## 📌 Proyecto Forms
 
-Uso y personalización del panel administrativo de Django.
+Validaciones y formularios avanzados.
 
-🔗 [M6-L6-D2-AdministradorDjango](https://github.com/Blandskron/M6-L6-D2-AdministradorDjango?utm_source=chatgpt.com)
+🔗 https://github.com/Blandskron/M6-L4-D2-Proyecto-Forms
+
+---
+
+# 🟢 Lección 5 — Autenticación
+
+## 📌 Login y Logout
+
+Sistema básico de autenticación Django.
+
+🔗 https://github.com/Blandskron/M6-L5-D1-LoginLogout
+
+---
+
+## 📌 Identity Bridge Auth
+
+Manejo avanzado de identidad.
+
+🔗 https://github.com/Blandskron/M6-L5-D2-Identity-Bridge-Auth
+
+---
+
+## 📌 Auth API
+
+Creación de endpoints de autenticación.
+
+🔗 https://github.com/Blandskron/M6-L5-D3-AuthApi
+
+---
+
+# 🟢 Lección 6 — Usuarios y Administración
+
+## 📌 Usuarios Roles y Permisos
+
+Gestión de usuarios, grupos y permisos.
+
+🔗 https://github.com/Blandskron/M6-L6-D1-UsuariosRolesyPermisos
+
+---
+
+## 📌 Administrador Django
+
+Uso y personalización del Django Admin.
+
+🔗 https://github.com/Blandskron/M6-L6-D2-AdministradorDjango
+
+---
+
+<br>
+
+# ⚙️ MÓDULO 7 — Django Avanzado, Bases de Datos, APIs y Plataformas
+
+En este módulo se desarrollan aplicaciones más completas utilizando Django con múltiples bases de datos, integración Frontend/Backend, seguridad, reportes, auditoría y documentación de APIs.
+
+---
+
+# 📚 Contenido del Módulo 7
+
+---
+
+# 🔵 Lección 1 — Bases de Datos Avanzadas
+
+## 📌 Multi Database
+
+Configuración y manejo de múltiples bases de datos dentro de Django.
+
+🔗 https://github.com/Blandskron/M7-L1-D1-MultiDB
+
+---
+
+## 📌 Base de Datos Inventario
+
+Diseño de modelos y estructura para sistema de inventario.
+
+🔗 https://github.com/Blandskron/M7-L1-D2-DBInventario
+
+---
+
+# 🔵 Lección 2 — Persistencia y Seguridad
+
+## 📌 Incidentes Operacionales
+
+Gestión y registro de incidentes operacionales.
+
+🔗 https://github.com/Blandskron/M7-L2-D1-IncidentesOperacionales
+
+---
+
+## 📌 Security Platform
+
+Plataforma enfocada en seguridad y gestión de información.
+
+🔗 https://github.com/Blandskron/M7-L2-D2-securityplatform
+
+---
+
+## 📌 Conexión Base de Datos
+
+Integración Django con bases de datos externas.
+
+🔗 https://github.com/Blandskron/M7-L2-D3-conexionDB
+
+---
+
+# 🔵 Lección 3 — Plataformas Django
+
+## 📌 Library Platform
+
+Sistema de gestión basado en Django.
+
+🔗 https://github.com/Blandskron/M7-L3-D1-libraryplatform
+
+---
+
+## 📌 Project Platform
+
+Gestión de proyectos mediante aplicación web.
+
+🔗 https://github.com/Blandskron/M7-L3-D2-projectplatform
+
+---
+
+## 📌 Frontend + Backend
+
+Comunicación entre frontend y backend.
+
+🔗 https://github.com/Blandskron/M7-L3-D3-FrontBack
+
+---
+
+# 🔵 Lección 4 — Sistemas Empresariales
+
+## 📌 Catalog System
+
+Sistema de catálogo y administración de productos.
+
+🔗 https://github.com/Blandskron/M7-L4-D1-catalog
+
+---
+
+## 📌 Reservations Platform
+
+Sistema de reservas utilizando Django.
+
+🔗 https://github.com/Blandskron/M7-L4-D2-reservations
+
+---
+
+# 🔵 Lección 5 — Reportes, Auditoría y APIs
+
+## 📌 Reportes
+
+Generación y administración de reportes.
+
+🔗 https://github.com/Blandskron/M7-L5-D1-Reportes
+
+---
+
+## 📌 Auditoría
+
+Implementación de auditoría y trazabilidad.
+
+🔗 https://github.com/Blandskron/M7-L5-D2-audit
+
+---
+
+## 📌 Swagger API Documentation
+
+Documentación profesional de APIs Django.
+
+🔗 https://github.com/Blandskron/M7-L5-D3-Swagger
+
+---
+
+# 🔵 Lección 6 — Gestión Empresarial
+
+## 📌 Support Manager
+
+Sistema de soporte y gestión interna.
+
+🔗 https://github.com/Blandskron/M7-L6-D1-support_manager
+
+---
+
+## 📌 Inventory Manager
+
+Sistema completo de inventario.
+
+🔗 https://github.com/Blandskron/M7-L6-D2-inventory_manager
+
+---
+
+# 🔵 Lección 7 — Plataformas Avanzadas
+
+## 📌 Internal Management Platform
+
+Gestión interna empresarial.
+
+🔗 https://github.com/Blandskron/M7-L7-D1-internal_management
+
+---
+
+## 📌 Auth Content Platform
+
+Sistema con autenticación y gestión de contenido.
+
+🔗 https://github.com/Blandskron/M7-L7-D2-auth_content_platform
 
 ---
 
 # 🛠️ Tecnologías Utilizadas
 
-* Django
 * Python
+* Django
+* Django REST Framework
+* SQLite
+* PostgreSQL
+* Django ORM
+* Django Admin
+* Django Authentication
+* Django Permissions
+* Django Templates
 * HTML5
 * CSS3
-* SQLite
-* Templates Django
-* Django Forms
-* Django Authentication
+* JavaScript
+* Swagger / OpenAPI
+* APIs REST
 
 ---
 
 # 👨‍💻 Autor
 
-Desarrollado por Bastian Landskron
+Desarrollado por:
 
-🔗 GitHub: [@Blandskron](https://github.com/Blandskron?utm_source=chatgpt.com)
+## Bastian Landskron
+
+GitHub:
+
+🔗 https://github.com/Blandskron
+
+---
+
+⭐ Repositorio creado como material práctico para aprendizaje y desarrollo profesional con Django.
